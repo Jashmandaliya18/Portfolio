@@ -46,3 +46,4 @@ coverage/
 *.synctex.gz
 *.fdb_latexmk
 *.fls
+.tex
