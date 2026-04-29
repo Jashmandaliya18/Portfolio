@@ -1,0 +1,115 @@
+/* Hide default cursor globally */
+* {
+  cursor: none !important;
+}
+
+/* ===== Core Dot ===== */
+.cursor-dot {
+  position: fixed;
+  width: 6px;
+  height: 6px;
+  background: var(--clr-primary);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 10001;
+  transform: translate(-50%, -50%);
+  transition: width 0.2s, height 0.2s, background 0.2s;
+  box-shadow: 0 0 8px rgba(0, 240, 255, 0.8);
+}
+
+.cursor-dot--hover {
+  width: 4px;
+  height: 4px;
+  background: var(--clr-secondary);
+  box-shadow: 0 0 12px rgba(57, 255, 20, 0.8);
+}
+
+/* ===== Trailing Ring ===== */
+.cursor-ring {
+  position: fixed;
+  width: 36px;
+  height: 36px;
+  border: 1.5px solid rgba(0, 240, 255, 0.4);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 10000;
+  transform: translate(-50%, -50%);
+  transition: width 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+              height 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+              border-color 0.3s,
+              background 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cursor-ring--hover {
+  width: 72px;
+  height: 72px;
+  border-color: rgba(57, 255, 20, 0.5);
+  background: rgba(57, 255, 20, 0.06);
+}
+
+.cursor-ring--view {
+  width: 80px;
+  height: 80px;
+  border-color: rgba(0, 240, 255, 0.5);
+  background: rgba(0, 240, 255, 0.06);
+}
+
+.cursor-ring--click {
+  width: 72px;
+  height: 72px;
+  border-color: rgba(57, 255, 20, 0.5);
+  background: rgba(57, 255, 20, 0.06);
+}
+
+.cursor-ring--click .cursor-ring__text {
+  color: var(--clr-secondary);
+}
+
+.cursor-ring__text {
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--clr-primary);
+  opacity: 0;
+  animation: cursor-text-in 0.3s ease forwards;
+}
+
+@keyframes cursor-text-in {
+  from { opacity: 0; transform: scale(0.8); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* ===== Glow Trail ===== */
+.cursor-glow {
+  position: fixed;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  transform: translate(-50%, -50%);
+  background: radial-gradient(
+    circle,
+    rgba(0, 240, 255, 0.04) 0%,
+    rgba(0, 240, 255, 0.01) 40%,
+    transparent 70%
+  );
+  mix-blend-mode: screen;
+}
+
+/* ===== Disable on mobile ===== */
+@media (max-width: 768px) {
+  * {
+    cursor: auto !important;
+  }
+  .cursor-dot,
+  .cursor-ring,
+  .cursor-glow {
+    display: none !important;
+  }
+}

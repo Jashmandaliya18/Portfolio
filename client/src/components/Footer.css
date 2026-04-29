@@ -1,0 +1,78 @@
+.footer {
+  position: relative;
+  padding: 60px 0 32px;
+  border-top: 1px solid var(--clr-border);
+  overflow: hidden;
+}
+
+.footer__glow {
+  position: absolute;
+  top: -100px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 600px;
+  height: 200px;
+  background: radial-gradient(ellipse, rgba(0, 240, 255, 0.04), transparent);
+  pointer-events: none;
+}
+
+.footer__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  text-align: center;
+}
+
+.footer__brand {
+  font-family: var(--font-mono);
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.footer__socials {
+  display: flex;
+  gap: 12px;
+}
+
+.footer__social-link {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  border: 1px solid var(--clr-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  color: var(--clr-text-muted);
+  transition: var(--transition-fast);
+  background: rgba(12, 12, 26, 0.5);
+}
+
+.footer__social-link:hover {
+  color: var(--clr-primary);
+  border-color: var(--clr-primary);
+  box-shadow: var(--glow-primary);
+  transform: translateY(-3px);
+}
+
+.footer__copy {
+  font-size: 0.85rem;
+  color: var(--clr-text-muted);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.footer__heart {
+  color: var(--clr-pink);
+  font-size: 0.75rem;
+  animation: pulse-glow 1.5s ease infinite;
+}
+
+.footer__tech {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--clr-text-dim);
+  letter-spacing: 1px;
+}

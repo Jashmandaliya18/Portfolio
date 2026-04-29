@@ -1,0 +1,240 @@
+.edu__layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 4rem;
+  position: relative;
+  z-index: 1;
+}
+
+@media (min-width: 992px) {
+  .edu__layout {
+    grid-template-columns: 1.2fr 1fr;
+    gap: 3rem;
+  }
+}
+
+.edu__section-title {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 2rem;
+}
+
+/* Timeline Base */
+.edu__timeline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding-left: 2rem;
+}
+
+.edu__timeline::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 2px;
+  height: 100%;
+  background: linear-gradient(
+    to bottom,
+    var(--clr-primary),
+    var(--clr-accent),
+    transparent
+  );
+  opacity: 0.5;
+}
+
+/* Timeline Item */
+.edu__item {
+  position: relative;
+}
+
+.edu__item-dot {
+  position: absolute;
+  left: -2rem;
+  top: 1.5rem;
+  transform: translate(-50%, -50%);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--bg-card);
+  border: 2px solid;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  z-index: 2;
+  box-shadow: 0 0 15px rgba(0,0,0,0.5);
+  transition: all 0.3s ease;
+}
+
+/* Colors for Dots */
+.edu__item--cyan .edu__item-dot {
+  border-color: var(--clr-primary);
+  color: var(--clr-primary);
+  box-shadow: 0 0 15px rgba(0, 240, 255, 0.4);
+}
+
+.edu__item--purple .edu__item-dot {
+  border-color: var(--clr-accent);
+  color: var(--clr-accent);
+  box-shadow: 0 0 15px rgba(168, 85, 247, 0.4);
+}
+
+.edu__item:hover .edu__item-dot {
+  transform: translate(-50%, -50%) scale(1.1);
+  background: var(--clr-primary);
+  color: #000;
+}
+.edu__item--purple:hover .edu__item-dot {
+  background: var(--clr-accent);
+}
+
+/* Content Box */
+.edu__item-content {
+  padding: 1.5rem;
+  border-left: 3px solid transparent;
+}
+
+.edu__item--cyan .edu__item-content {
+  border-left-color: var(--clr-primary);
+}
+
+.edu__item--purple .edu__item-content {
+  border-left-color: var(--clr-accent);
+}
+
+.edu__item-period {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--clr-text-muted);
+  margin-bottom: 0.5rem;
+}
+
+.edu__item-degree {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--clr-text);
+  margin-bottom: 0.3rem;
+}
+
+.edu__item-school {
+  font-size: 1rem;
+  color: var(--clr-primary);
+  margin-bottom: 1rem;
+}
+
+.edu__item--purple .edu__item-school {
+  color: var(--clr-accent);
+}
+
+.edu__item-details {
+  font-size: 0.95rem;
+  color: var(--clr-text-muted);
+  line-height: 1.6;
+}
+
+/* Certification Cards Grid */
+.edu__cert-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.edu__cert-card {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  border-left: 4px solid var(--clr-secondary);
+}
+
+.edu__cert-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.edu__cert-icon {
+  font-size: 2rem;
+  color: var(--clr-secondary);
+  background: rgba(57, 255, 20, 0.1);
+  padding: 0.8rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.edu__cert-card:nth-child(even) {
+  border-left-color: #ff9900; /* AWS Orange */
+}
+.edu__cert-card:nth-child(even) .edu__cert-icon {
+  color: #ff9900;
+  background: rgba(255, 153, 0, 0.1);
+}
+
+.edu__cert-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--clr-text);
+  margin-bottom: 0.2rem;
+}
+
+.edu__cert-issuer {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--clr-text-muted);
+}
+
+.edu__cert-desc {
+  font-size: 0.9rem;
+  color: var(--clr-text-muted);
+  line-height: 1.6;
+}
+
+
+/* Coursework List */
+.edu__coursework {
+  padding: 2rem;
+}
+
+.edu__coursework-title {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  color: var(--clr-text);
+  margin-bottom: 1.5rem;
+}
+
+.edu__coursework-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+@media (min-width: 600px) {
+  .edu__coursework-list {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.edu__course-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.95rem;
+  color: var(--clr-text-muted);
+  cursor: default;
+}
+
+.edu__course-bullet {
+  color: var(--clr-secondary);
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+}
