@@ -4,7 +4,7 @@ import { useMouseContext } from '../context/MouseContext';
 import * as THREE from 'three';
 import { useRef } from 'react';
 
-/* ===== Minimalist Floating Particles ===== */
+
 function MouseReactiveDust() {
   const dustRef = useRef();
   const { normalizedPosition, isMobile } = useMouseContext();
@@ -24,7 +24,7 @@ function MouseReactiveDust() {
   );
 }
 
-/* ===== Clean Starry Sky Background ===== */
+
 export default function Scene3D() {
   const { isMobile } = useMouseContext();
 
@@ -45,13 +45,14 @@ export default function Scene3D() {
       >
         <color attach="background" args={['#030308']} />
         
-        {/* Deep background stars */}
+        {}
         <Stars radius={50} depth={50} count={isMobile ? 1000 : 3000} factor={4} saturation={0} fade speed={1} />
         
-        {/* Interactive floating dust/particles */}
+        {}
         <MouseReactiveDust />
       </Canvas>
       <div className="grid-overlay" style={{ opacity: 0.05 }} />
     </div>
   );
 }
+

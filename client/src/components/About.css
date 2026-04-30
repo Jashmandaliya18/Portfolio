@@ -5,7 +5,7 @@
   align-items: start;
 }
 
-/* Terminal card */
+
 .about__terminal-bar {
   display: flex;
   align-items: center;
@@ -59,7 +59,7 @@
   color: var(--clr-text);
 }
 
-/* Stats */
+
 .about__stats {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -101,3 +101,4 @@
     grid-template-columns: 1fr 1fr;
   }
 }
+

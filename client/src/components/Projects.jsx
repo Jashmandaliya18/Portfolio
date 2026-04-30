@@ -100,7 +100,7 @@ export default function Projects() {
                     ))}
                   </div>
 
-                  {/* Decorative scan line */}
+                  {}
                   <div className="projects__scan-line" />
                 </motion.div>
               </Hoverable>
@@ -111,3 +111,4 @@ export default function Projects() {
     </section>
   );
 }
+

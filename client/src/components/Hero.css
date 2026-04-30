@@ -8,7 +8,7 @@
   padding-top: 80px;
 }
 
-/* Decorative blurs */
+
 .hero__decoration {
   position: absolute;
   border-radius: 50%;
@@ -47,7 +47,7 @@
   z-index: 1;
 }
 
-/* ---------- Content ---------- */
+
 .hero__content {
   animation: slide-up 0.8s ease forwards;
 }
@@ -149,7 +149,7 @@
   background: rgba(0, 240, 255, 0.05);
 }
 
-/* ---------- Visual / Image ---------- */
+
 .hero__visual {
   display: flex;
   justify-content: center;
@@ -220,9 +220,9 @@
   animation: rotate-slow 30s linear infinite reverse;
 }
 
-/* Floating cards removed */
 
-/* Scroll indicator */
+
+
 .hero__scroll-indicator {
   position: absolute;
   bottom: 40px;
@@ -238,7 +238,7 @@
   color: var(--clr-primary);
 }
 
-/* ---------- Responsive ---------- */
+
 @media (max-width: 992px) {
   .hero__inner {
     grid-template-columns: 1fr;
@@ -264,7 +264,7 @@
     width: 280px;
     height: 280px;
   }
-/* Float cards removed from mobile media query */
+
 }
 
 @media (max-width: 480px) {
@@ -276,3 +276,4 @@
     height: 240px;
   }
 }
+

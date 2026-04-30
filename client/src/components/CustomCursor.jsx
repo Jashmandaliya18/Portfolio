@@ -8,7 +8,7 @@ export default function CustomCursor() {
 
   return (
     <>
-      {/* Core dot — follows raw position for responsiveness */}
+      {}
       <div
         className={`cursor-dot ${isHovering ? 'cursor-dot--hover' : ''}`}
         style={{
@@ -17,7 +17,7 @@ export default function CustomCursor() {
         }}
       />
 
-      {/* Trailing ring — follows smoothed position for premium feel */}
+      {}
       <div
         className={`cursor-ring ${isHovering ? `cursor-ring--hover cursor-ring--${hoverType || 'default'}` : ''}`}
         style={{
@@ -29,7 +29,7 @@ export default function CustomCursor() {
         {isHovering && hoverType === 'click' && <span className="cursor-ring__text">Click</span>}
       </div>
 
-      {/* Glow trail */}
+      {}
       <div
         className="cursor-glow"
         style={{
@@ -40,3 +40,4 @@ export default function CustomCursor() {
     </>
   );
 }
+

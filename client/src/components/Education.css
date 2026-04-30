@@ -21,7 +21,7 @@
   margin-bottom: 2rem;
 }
 
-/* Timeline Base */
+
 .edu__timeline {
   position: relative;
   display: flex;
@@ -46,7 +46,7 @@
   opacity: 0.5;
 }
 
-/* Timeline Item */
+
 .edu__item {
   position: relative;
 }
@@ -70,7 +70,7 @@
   transition: all 0.3s ease;
 }
 
-/* Colors for Dots */
+
 .edu__item--cyan .edu__item-dot {
   border-color: var(--clr-primary);
   color: var(--clr-primary);
@@ -92,7 +92,7 @@
   background: var(--clr-accent);
 }
 
-/* Content Box */
+
 .edu__item-content {
   padding: 1.5rem;
   border-left: 3px solid transparent;
@@ -137,7 +137,7 @@
   line-height: 1.6;
 }
 
-/* Certification Cards Grid */
+
 .edu__cert-grid {
   display: flex;
   flex-direction: column;
@@ -170,7 +170,7 @@
 }
 
 .edu__cert-card:nth-child(even) {
-  border-left-color: #ff9900; /* AWS Orange */
+  border-left-color: #ff9900; 
 }
 .edu__cert-card:nth-child(even) .edu__cert-icon {
   color: #ff9900;
@@ -197,7 +197,7 @@
 }
 
 
-/* Coursework List */
+
 .edu__coursework {
   padding: 2rem;
 }
@@ -238,3 +238,4 @@
   font-family: var(--font-display);
   font-size: 1.2rem;
 }
+

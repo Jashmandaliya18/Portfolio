@@ -28,13 +28,7 @@ const variants = {
   },
 };
 
-/**
- * Scroll reveal wrapper using Framer Motion.
- * @param {string} variant - 'fadeUp' | 'fadeDown' | 'fadeLeft' | 'fadeRight' | 'scale' | 'blur'
- * @param {number} delay - Animation delay in seconds
- * @param {number} duration - Animation duration in seconds
- * @param {string} className - Additional CSS classes
- */
+
 export default function ScrollReveal({
   children,
   variant = 'fadeUp',
@@ -71,9 +65,7 @@ export default function ScrollReveal({
   );
 }
 
-/**
- * Stagger container for child animations.
- */
+
 export function StaggerContainer({
   children,
   stagger = 0.08,
@@ -107,9 +99,7 @@ export function StaggerContainer({
   );
 }
 
-/**
- * Individual stagger item (use inside StaggerContainer).
- */
+
 export function StaggerItem({
   children,
   variant = 'fadeUp',
@@ -130,3 +120,4 @@ export function StaggerItem({
     </motion.div>
   );
 }
+

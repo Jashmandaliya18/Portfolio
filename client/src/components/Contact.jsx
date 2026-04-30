@@ -43,7 +43,7 @@ export default function Contact() {
         </ScrollReveal>
 
         <div className="contact__grid">
-          {/* Info cards */}
+          {}
           <ScrollReveal variant="fadeLeft" delay={0.1}>
             <div className="contact__info">
               {[
@@ -72,7 +72,7 @@ export default function Contact() {
                 </Hoverable>
               ))}
 
-              {/* Decorative terminal */}
+              {}
               <div className="contact__terminal glass-card">
                 <div className="about__terminal-bar">
                   <span className="about__dot about__dot--red" />
@@ -83,7 +83,7 @@ export default function Contact() {
 {`> const response = await
     fetch('/api/hire-me');
 
-> console.log(response);
+> 
   { status: 200,
     message: "Let's build
     something amazing!" }`}
@@ -92,7 +92,7 @@ export default function Contact() {
             </div>
           </ScrollReveal>
 
-          {/* Form */}
+          {}
           <ScrollReveal variant="fadeRight" delay={0.2}>
             <form className="contact__form glass-card" onSubmit={handleSubmit}>
               <div className="contact__form-group">
@@ -181,3 +181,4 @@ export default function Contact() {
     </section>
   );
 }
+

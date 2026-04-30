@@ -80,7 +80,7 @@
   gap: 8px;
 }
 
-/* Scan line effect */
+
 .projects__scan-line {
   position: absolute;
   left: 0;
@@ -102,3 +102,4 @@
     grid-template-columns: 1fr;
   }
 }
+

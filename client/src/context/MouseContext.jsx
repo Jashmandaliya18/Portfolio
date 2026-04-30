@@ -14,11 +14,7 @@ export function useMouseContext() {
   return useContext(MouseContext);
 }
 
-/**
- * Custom hook for parallax transforms.
- * @param {number} depth - Parallax intensity multiplier (e.g. 0.02 = subtle, 0.08 = strong)
- * @param {boolean} tilt - Whether to apply 3D tilt rotation
- */
+
 export function useParallax(depth = 0.03, tilt = false) {
   const { normalizedPosition, isMobile } = useMouseContext();
 
@@ -45,14 +41,14 @@ export function MouseProvider({ children }) {
   const [hoverType, setHoverType] = useState(null);
   const [isMobile, setIsMobile] = useState(false);
   
-  // Track magnetic targets
+
   const [magnetTarget, setMagnetTarget] = useState(null);
 
   const posRef = useRef({ x: 0, y: 0 });
   const smoothRef = useRef({ x: 0, y: 0 });
   const rafRef = useRef(null);
 
-  // Detect mobile
+
   useEffect(() => {
     const check = () => {
       setIsMobile(window.innerWidth < 768 || 'ontouchstart' in window);
@@ -62,7 +58,7 @@ export function MouseProvider({ children }) {
     return () => window.removeEventListener('resize', check);
   }, []);
 
-  // Track raw mouse position
+
   useEffect(() => {
     if (isMobile) return;
 
@@ -70,7 +66,7 @@ export function MouseProvider({ children }) {
       posRef.current = { x: e.clientX, y: e.clientY };
       setPosition({ x: e.clientX, y: e.clientY });
 
-      // Normalized: -1 to 1 from center
+
       const nx = (e.clientX / window.innerWidth) * 2 - 1;
       const ny = (e.clientY / window.innerHeight) * 2 - 1;
       setNormalizedPosition({ x: nx, y: ny });
@@ -80,7 +76,7 @@ export function MouseProvider({ children }) {
     return () => window.removeEventListener('mousemove', onMouseMove);
   }, [isMobile]);
 
-  // Smooth lerp loop
+
   useEffect(() => {
     if (isMobile) return;
 
@@ -120,3 +116,4 @@ export function MouseProvider({ children }) {
     </MouseContext.Provider>
   );
 }
+

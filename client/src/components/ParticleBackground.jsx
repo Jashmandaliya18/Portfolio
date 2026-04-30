@@ -17,7 +17,7 @@ export default function ParticleBackground() {
     resize();
     window.addEventListener('resize', resize);
 
-    // Create particles (stars)
+
     for (let i = 0; i < 120; i++) {
       particles.push({
         x: Math.random() * canvas.width,
@@ -30,7 +30,7 @@ export default function ParticleBackground() {
       });
     }
 
-    // Create floating orbs
+
     for (let i = 0; i < 5; i++) {
       orbs.push({
         x: Math.random() * canvas.width,
@@ -49,7 +49,7 @@ export default function ParticleBackground() {
     const animate = () => {
       ctx.clearRect(0, 0, canvas.width, canvas.height);
 
-      // Draw orbs (background glow)
+
       orbs.forEach(orb => {
         const gradient = ctx.createRadialGradient(orb.x, orb.y, 0, orb.x, orb.y, orb.radius);
         gradient.addColorStop(0, orb.color);
@@ -67,7 +67,7 @@ export default function ParticleBackground() {
         if (orb.y > canvas.height + orb.radius) orb.y = -orb.radius;
       });
 
-      // Draw particles
+
       particles.forEach(p => {
         p.pulse += 0.02;
         const currentOpacity = p.opacity * (0.6 + Math.sin(p.pulse) * 0.4);
@@ -76,7 +76,7 @@ export default function ParticleBackground() {
         ctx.fillStyle = `rgba(0, 240, 255, ${currentOpacity})`;
         ctx.fill();
 
-        // Subtle glow
+
         if (p.size > 1) {
           ctx.beginPath();
           ctx.arc(p.x, p.y, p.size * 3, 0, Math.PI * 2);
@@ -92,7 +92,7 @@ export default function ParticleBackground() {
         if (p.y > canvas.height) p.y = 0;
       });
 
-      // Draw connections between close particles
+
       for (let i = 0; i < particles.length; i++) {
         for (let j = i + 1; j < particles.length; j++) {
           const dx = particles[i].x - particles[j].x;
@@ -135,3 +135,4 @@ export default function ParticleBackground() {
     />
   );
 }
+

@@ -1,10 +1,7 @@
 import { useCallback } from 'react';
 import { useMouseContext } from '../context/MouseContext';
 
-/**
- * Wrapper that adds hover state tracking for the custom cursor.
- * @param {string} hoverType - 'default' | 'view' | 'click'
- */
+
 export default function Hoverable({
   children,
   hoverType = 'default',
@@ -33,3 +30,4 @@ export default function Hoverable({
     </Component>
   );
 }
+

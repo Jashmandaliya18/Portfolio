@@ -2,7 +2,6 @@ const express = require('express');
 const router = express.Router();
 const Contact = require('../models/Contact');
 
-// POST /api/contact
 router.post('/', async (req, res) => {
   try {
     const { name, email, message } = req.body;
@@ -18,7 +17,7 @@ router.post('/', async (req, res) => {
 
     res.status(201).json({
       success: true,
-      message: 'Message received! I will get back to you soon.',
+      message: 'Message received!',
       data: { id: contact._id },
     });
   } catch (err) {
@@ -26,15 +25,14 @@ router.post('/', async (req, res) => {
       const errors = Object.values(err.errors).map(e => e.message);
       return res.status(400).json({ success: false, error: errors.join(', ') });
     }
-    console.error('Contact form error:', err);
+    console.error(err);
     res.status(500).json({
       success: false,
-      error: 'Server error. Please try again later.',
+      error: 'Server error',
     });
   }
 });
 
-// GET /api/contact (for admin - optional)
 router.get('/', async (req, res) => {
   try {
     const messages = await Contact.find().sort({ createdAt: -1 }).limit(50);
@@ -45,3 +43,4 @@ router.get('/', async (req, res) => {
 });
 
 module.exports = router;
+

@@ -6,7 +6,7 @@
   margin-top: 20px;
 }
 
-/* ---------- Left Menu ---------- */
+
 .cp-menu {
   display: flex;
   flex-direction: column;
@@ -95,7 +95,7 @@
   color: #e2e8f0;
 }
 
-/* ---------- Right Dashboard Details ---------- */
+
 .cp-details-wrapper {
   height: 100%;
 }
@@ -110,7 +110,7 @@
   background: rgba(12, 12, 26, 0.8);
 }
 
-/* Override the global pseudo elements causing visual glitches */
+
 .cp-details.glass-card::before, .cp-details.glass-card::after {
   display: none !important;
 }
@@ -236,7 +236,7 @@
   opacity: 0.6;
 }
 
-/* ---------- Responsive ---------- */
+
 @media (max-width: 992px) {
   .cp-dashboard {
     grid-template-columns: 1fr;
@@ -286,3 +286,4 @@
     grid-template-columns: 1fr;
   }
 }
+

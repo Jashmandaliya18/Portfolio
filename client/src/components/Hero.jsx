@@ -21,7 +21,6 @@ export default function Hero() {
   const [isDeleting, setIsDeleting] = useState(false);
   const { normalizedPosition, isMobile } = useMouseContext();
 
-  // Parallax styles at different depths
   const parallaxBg = useParallax(0.015);
   const parallaxContent = useParallax(0.025);
   const parallaxImage = useParallax(0.04, true);
@@ -53,7 +52,6 @@ export default function Hero() {
 
   return (
     <section className="hero" id="hero">
-      {/* Decorative elements with parallax */}
       <div className="hero__decoration hero__decoration--1" style={parallaxBg} />
       <div className="hero__decoration hero__decoration--2" style={parallaxBg} />
       <div className="hero__decoration hero__decoration--3" style={parallaxBg} />
@@ -169,7 +167,6 @@ export default function Hero() {
                   ease: 'easeInOut',
                 }}
               />
-              {/* Removed floating badges for a cleaner portrait look */}
             </div>
           </div>
         </ScrollReveal>
@@ -187,3 +184,4 @@ export default function Hero() {
     </section>
   );
 }
+

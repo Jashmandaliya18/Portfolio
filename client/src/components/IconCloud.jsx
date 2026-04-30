@@ -40,7 +40,7 @@ export default function IconCloud({ iconSlugs }) {
     if (!data) return null;
 
     return Object.values(data.simpleIcons).map((icon) => {
-      // Create a nice glow effect around the icons to match the theme
+
       const isDarkIcon = icon.slug === 'github' || icon.slug === 'docker' || icon.hex === '000000';
       const aProps = {
         href: undefined,
@@ -74,3 +74,4 @@ export default function IconCloud({ iconSlugs }) {
     </Cloud>
   );
 }
+

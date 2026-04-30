@@ -51,7 +51,7 @@ export default function CompetitiveProgramming() {
         </ScrollReveal>
 
         <div className="cp-dashboard">
-          {/* Left Side: Interactive Menu */}
+          {}
           <ScrollReveal variant="fadeLeft" className="cp-menu">
             {platforms.map((p) => (
               <Hoverable hoverType="click" key={p.id}>
@@ -89,7 +89,7 @@ export default function CompetitiveProgramming() {
             ))}
           </ScrollReveal>
 
-          {/* Right Side: Detailed Dashboard View */}
+          {}
           <ScrollReveal variant="fadeRight" className="cp-details-wrapper" delay={0.2}>
             <div className="cp-details glass-card" style={{ '--active-accent': activePlatform.accent }}>
               <AnimatePresence mode="wait">
@@ -161,7 +161,7 @@ export default function CompetitiveProgramming() {
                     )}
                   </div>
                   
-                  {/* Background ambient glow matching the platform color */}
+                  {}
                   <div className="cp-ambient-glow" style={{ background: `radial-gradient(circle at 80% 20%, ${activePlatform.accent}15, transparent 60%)` }} />
                 </motion.div>
               </AnimatePresence>
@@ -172,3 +172,4 @@ export default function CompetitiveProgramming() {
     </section>
   );
 }
+

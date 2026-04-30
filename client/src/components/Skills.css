@@ -65,10 +65,11 @@
   cursor: grabbing;
 }
 
-/* Category Dot used in titles */
+
 .skills__category-dot {
   width: 12px;
   height: 12px;
   border-radius: 50%;
   display: inline-block;
 }
+

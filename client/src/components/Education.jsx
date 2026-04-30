@@ -62,7 +62,7 @@ export default function Education() {
         </ScrollReveal>
 
         <div className="edu__layout">
-          {/* Timeline for Education */}
+          {}
           <div className="edu__left-col">
             <h3 className="edu__section-title" style={{ color: 'var(--clr-cyan)', marginBottom: '2rem' }}>
               Education
@@ -89,7 +89,7 @@ export default function Education() {
               ))}
             </StaggerContainer>
 
-            {/* Coursework under Education */}
+            {}
             <ScrollReveal variant="fadeUp" delay={0.3}>
               <div className="edu__coursework glass-card" style={{ marginTop: '3rem' }}>
                 <h3 className="edu__coursework-title">
@@ -113,7 +113,7 @@ export default function Education() {
             </ScrollReveal>
           </div>
 
-          {/* Cards for Certifications */}
+          {}
           <div className="edu__right-col">
              <h3 className="edu__section-title" style={{ color: 'var(--clr-secondary)', marginBottom: '2rem', paddingLeft: '1rem' }}>
               Certifications & Honors
@@ -150,3 +150,4 @@ export default function Education() {
     </section>
   );
 }
+
