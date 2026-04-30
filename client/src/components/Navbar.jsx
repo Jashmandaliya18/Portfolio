@@ -104,11 +104,11 @@ export default function Navbar() {
 
         <Hoverable hoverType="click">
           <button
-            className="navbar__toggle"
+            className={`navbar__toggle ${menuOpen ? 'navbar__toggle--open' : ''}`}
             onClick={() => setMenuOpen(!menuOpen)}
             aria-label="Toggle menu"
           >
-            {menuOpen ? <HiX size={24} /> : <HiMenuAlt3 size={24} />}
+            {menuOpen ? <HiX size={28} /> : <HiMenuAlt3 size={24} />}
           </button>
         </Hoverable>
       </div>

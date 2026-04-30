@@ -5,7 +5,7 @@ import './Skills.css';
 
 const slugs = [
   'javascript',
-  'java',
+  'openjdk',
   'python',
   'html5',
   'css3',
@@ -19,9 +19,9 @@ const slugs = [
   'postman',
   'docker',
   'linux',
-  'amazonaws',
+  'amazonwebservices',
   'firebase',
-  'visualstudiocode',
+  'vscode',
   'c',
   'cplusplus'
 ];

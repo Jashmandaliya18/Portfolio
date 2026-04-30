@@ -42,6 +42,7 @@ export default function Scene3D() {
         camera={{ position: [0, 0, 10], fov: 60 }}
         dpr={isMobile ? 1 : Math.min(window.devicePixelRatio, 1.5)}
         gl={{ antialias: true, alpha: false }}
+        clock={new THREE.Timer()}
       >
         <color attach="background" args={['#030308']} />
         
