@@ -19,7 +19,7 @@ export default function Contact() {
     e.preventDefault();
     setStatus('sending');
     try {
-      await axios.post('http://localhost:5000/api/contact', form);
+      await axios.post('/api/contact', form);
       setStatus('success');
       setForm({ name: '', email: '', message: '' });
       setTimeout(() => setStatus(''), 4000);
