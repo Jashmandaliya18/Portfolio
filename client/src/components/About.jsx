@@ -6,8 +6,8 @@ import './About.css';
 
 const stats = [
   { value: '400+', label: 'CF Problems', icon: <FaCode /> },
-  { value: '250+', label: 'LC Problems', icon: <FaBrain /> },
-  { value: '8.25', label: 'CGPA', icon: <HiAcademicCap /> },
+  { value: '500+', label: 'LC Problems', icon: <FaBrain /> },
+  { value: '8.37', label: 'CGPA', icon: <HiAcademicCap /> },
   { value: '2', label: 'Projects Live', icon: <FaServer /> },
 ];
 
@@ -61,7 +61,7 @@ export default function About() {
               </p>
               <p className="about__bio">
                 Currently pursuing my B.Tech at <strong>Nirma University, Ahmedabad</strong> with
-                a <strong>CGPA of 8.25/10</strong>. I'm proficient in the MERN stack and enjoy
+                a <strong>CGPA of 8.37/10</strong>. I'm proficient in the MERN stack and enjoy
                 pushing my limits on platforms like Codeforces (Pupil), CodeChef (2-Star),
                 and LeetCode.
               </p>

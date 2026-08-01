@@ -13,7 +13,7 @@ const platforms = [
     icon: <SiLeetcode />,
     rating: 1782,
     maxRating: '1782',
-    problems: '250+',
+    problems: '500+',
     color: 'purple',
     url: 'https://leetcode.com/u/Kya_Haal_Chaal/',
     description: 'Consistently solving algorithmic challenges and participating in weekly contests.',
@@ -31,6 +31,18 @@ const platforms = [
     url: 'https://codeforces.com/profile/Jash_Mandaliya',
     description: 'Active participant in Div. 2 and Div. 3 contests, focusing on advanced data structures.',
     accent: '#00f0ff'
+  },
+  {
+    id: 'codechef',
+    name: 'CodeChef',
+    icon: <SiCodechef />,
+    rating: 1542,
+    maxRating: '1542',
+    rank: '2-Star',
+    color: 'orange',
+    url: 'https://www.codechef.com/users/k_h_o_n_s_h_u',
+    description: 'Participating in monthly contests and star challenges to sharpen speed and accuracy.',
+    accent: '#f59e0b'
   }
 ];
 
@@ -150,7 +162,7 @@ export default function CompetitiveProgramming() {
 
                     {activePlatform.problems && (
                       <div className="cp-stat-box glass-card">
-                        <div className="cp-stat-icon" style={{ color: activePlatform.accent }}><SiLeetcode /></div>
+                        <div className="cp-stat-icon" style={{ color: activePlatform.accent }}>{activePlatform.icon}</div>
                         <div className="cp-stat-data">
                           <span className="cp-stat-val" style={{ textShadow: `0 0 15px ${activePlatform.accent}40` }}>
                             {activePlatform.problems}

@@ -9,7 +9,7 @@ const education = [
     degree: 'B.Tech. in Computer Science',
     school: 'Nirma University, Ahmedabad, Gujarat',
     period: 'July 2023 — Present',
-    details: 'CGPA: 8.25 / 10',
+    details: 'CGPA: 8.37 / 10',
     color: 'cyan',
   },
   {
@@ -39,12 +39,10 @@ const certifications = [
 ];
 
 const coursework = [
-  'Data Structures & Algorithms',
-  'Operating Systems',
+  'Data Structures and Algorithms',
+  'Operating System',
   'Object-Oriented Programming',
-  'System Design',
   'Database Management Systems',
-  'Web Technologies',
 ];
 
 export default function Education() {

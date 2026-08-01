@@ -16,6 +16,16 @@ const projects = [
     color: 'cyan',
   },
   {
+    title: 'SeatDekho',
+    subtitle: 'Drama Ticket Booking Platform | Live',
+    description:
+      'Developed a full-stack drama ticket booking platform with separate user and admin modules using the MERN stack. Built a dynamic seat layout system allowing admins to create shows with custom seating arrangements and ticket pricing. Implemented seat booking, QR code ticket generation, JWT-based authentication and Razorpay payment integration (Test Mode).',
+    tech: ['MERN Stack', 'MongoDB', 'Express.js', 'React.js', 'Node.js', 'Razorpay', 'JWT'],
+    github: 'https://github.com/Jashmandaliya18/SeatDekho',
+    live: 'https://seatdekho.vercel.app/',
+    color: 'pink',
+  },
+  {
     title: 'VideoTube',
     subtitle: 'Backend REST API',
     description:
